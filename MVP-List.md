@@ -9,6 +9,7 @@
 ## Player weapons upgrade as the player accumulate points from kills
 * Grenade/Rocket launcher unlocks at 200 points, has a blast radius upon impact
 * Laser Beams unlocks at 500 points, shoots through horizontal axis
+* Keys to select weapons: Q - pistol, W - Grenade Launcher, E - Laser Beam
 
 ## Menu, Instructions, Scoreboard
 * Instruction screen with background, objectives, rules and controls of the game
