@@ -2,7 +2,7 @@ Welcome to the Gease-Shooter wiki!
 
 # Gease-Shooter Design Documents
 
-[Gease-Shooter not Live yet](https://github.com/hongchris96/Gease-Shooter/wiki/)
+[Gease-Shooter Live](https://hongchris96.github.io/Geese-Shooter/)
 
 * [Background](https://github.com/hongchris96/Gease-Shooter/wiki/Background)
 * [MVP List](https://github.com/hongchris96/Gease-Shooter/wiki//MVP-List)
