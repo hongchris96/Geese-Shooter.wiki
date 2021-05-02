@@ -15,4 +15,3 @@
 * Instruction screen with background, objectives, rules and controls of the game
 * Player can start, pause, restart and exit the game
 * Player's Score and Stopwatch timer is properly shown during the game
-* Leaderboard is available
