@@ -1,3 +1,3 @@
-* Javascript, Canvas
-* CSS, image sprites
-* HTML
+* Javascript, image sprites
+* HTML, Canvas
+* CSS
