@@ -14,7 +14,6 @@
 ## Day 3 Collision and points/timer setup
 * Create collision function between projectile and goose
 * Set up points and timer system
-* Set up leaderboard page
 * Change weapon and projectile appearance/animation based on settings
 
 ## Day 4 Continue unfinished function from day before and add features beyond basic
